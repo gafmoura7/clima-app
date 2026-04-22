@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  back:
+    build: ./back
+    ports:
+      - "3001:3001"
+    env_file:
+      - ./back/.env
+
+  front:
+    build: ./front
+    ports:
+      - "5173:5173"
+    depends_on:
+      - back
