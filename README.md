@@ -65,3 +65,6 @@ OPENWEATHER_API_KEY=sua_chave_aqui
 Obtenha sua chave gratuita em [openweathermap.org](https://openweathermap.org)
 
 ## 📸 Preview
+
+<img width="1358" height="628" alt="Captura de tela 2026-04-22 124541" src="https://github.com/user-attachments/assets/092eab34-d94b-4249-87f9-f1ce2bbc72b0" />
+
